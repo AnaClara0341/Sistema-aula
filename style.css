@@ -1,13 +1,13 @@
 body{
     font-family: Arial, sans-serif;
-    background: #66aa77
+    background: #a29aff
 }
 
     .container{
         max-width: 400px;
         margin: 0 auto;
         padding: 24px;
-        background: rgb(177, 255, 210);
+        background: rgb(190, 211, 255);
         border-radius: 12px;
     }
     
@@ -20,7 +20,10 @@ body{
         width: 100%;
         padding: 8px;
         box-sizing: border-box;
-        background-color: rgb(182, 247, 222);
+        background-color: rgb(226, 245, 238);
+        border: none;
+        
+    
     }
 
     #resultado{
@@ -30,8 +33,21 @@ body{
     }
 
     #btn-calcular{
-        background-color: rgb(19, 75, 37);
-        width: 27%;
-        padding: 3%;
+        background-color: rgb(27, 21, 102);
+        width: 100%;
+        padding: 12px;
+        margin-top: 20px;
+        color: white;
+        border: none;
+        font-weight: bold;
+        border-radius: 6px;
         
     }
+
+    label{
+        display: block;
+        margin-top: 14px;
+        font-weight: bold;
+    }
+
+    
